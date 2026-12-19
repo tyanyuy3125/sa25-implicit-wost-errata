@@ -1,0 +1,10 @@
+MINIMIZE, min |y - x|^2 s.t. f(y) = 0, true value 4, tolerance 0.001
+D1 = [-5,5]^2, tight:                 printed: lower bound of min = 3.99805    corrected: lower bound of min = 3.99805    corrected, no UB: lower bound of min = 3.99805
+D1 = [-5,5]^2, expanded:              printed: EMPTY (minimiser pruned)        corrected: lower bound of min = 3.99317    corrected, no UB: lower bound of min = 3.99317
+D2 = [-4.7,5.3]x[-5.1,4.9], tight:    printed: lower bound of min = 3.99932    corrected: lower bound of min = 3.99932    corrected, no UB: lower bound of min = 3.99932
+D2 = [-4.7,5.3]x[-5.1,4.9], expanded: printed: EMPTY (minimiser pruned)        corrected: lower bound of min = 3.99444    corrected, no UB: lower bound of min = 3.99444
+
+SOLVE, boxes covering f(y) = 0 inside [0,5]x[-2,2], tolerance 1e-2
+printed:   0 boxes accepted, did not terminate within 100001 iterations
+corrected: 922 boxes accepted, terminated after 3677 iterations
+corrected boxes cover 1000 sampled points of the circle: true
