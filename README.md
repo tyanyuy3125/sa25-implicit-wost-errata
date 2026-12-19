@@ -1,6 +1,6 @@
-# Erratum: Listings 1 and 2 of "Geometric Queries on Closed Implicit Surfaces for Walk on Stars"
+# Errata: Listings 1 and 2 of "Geometric Queries on Closed Implicit Surfaces for Walk on Stars"
 
-This erratum concerns
+These errata are published by the author of the paper; they are not an official correction by the publisher. They concern
 
 > Tianyu Huang. 2025. *Geometric Queries on Closed Implicit Surfaces for Walk on Stars.* SIGGRAPH Asia 2025 Technical Communications. doi:[10.1145/3757376.3771378](https://doi.org/10.1145/3757376.3771378), arXiv:[2510.07275](https://arxiv.org/abs/2510.07275).
 
